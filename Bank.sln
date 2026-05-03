@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bank", "Bank\Bank.csproj", "{255F7FCF-5F2D-4E97-AB9B-82A4DE0F645C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankTest", "BankTest\BankTest.csproj", "{951E6CF1-606E-4AC8-8474-C58D5D143B76}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{255F7FCF-5F2D-4E97-AB9B-82A4DE0F645C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{255F7FCF-5F2D-4E97-AB9B-82A4DE0F645C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{255F7FCF-5F2D-4E97-AB9B-82A4DE0F645C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{255F7FCF-5F2D-4E97-AB9B-82A4DE0F645C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{951E6CF1-606E-4AC8-8474-C58D5D143B76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{951E6CF1-606E-4AC8-8474-C58D5D143B76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{951E6CF1-606E-4AC8-8474-C58D5D143B76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{951E6CF1-606E-4AC8-8474-C58D5D143B76}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {75B53CC7-BD1A-4B07-AD9B-D6EB91F0A43C}
+	EndGlobalSection
+EndGlobal

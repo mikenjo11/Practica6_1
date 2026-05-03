@@ -1,0 +1,6 @@
+E:\ENTORNOS DE DESARROLLO\Bank\Bank\bin\Debug\Bank.dll
+E:\ENTORNOS DE DESARROLLO\Bank\Bank\bin\Debug\Bank.pdb
+E:\ENTORNOS DE DESARROLLO\Bank\Bank\obj\Debug\Bank.csproj.AssemblyReference.cache
+E:\ENTORNOS DE DESARROLLO\Bank\Bank\obj\Debug\Bank.csproj.CoreCompileInputs.cache
+E:\ENTORNOS DE DESARROLLO\Bank\Bank\obj\Debug\Bank.dll
+E:\ENTORNOS DE DESARROLLO\Bank\Bank\obj\Debug\Bank.pdb

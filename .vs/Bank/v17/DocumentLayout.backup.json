@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ENTORNOS DE DESARROLLO\\Bank\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{951E6CF1-606E-4AC8-8474-C58D5D143B76}|BankTest\\BankTest.csproj|e:\\entornos de desarrollo\\bank\\banktest\\bankaccounttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951E6CF1-606E-4AC8-8474-C58D5D143B76}|BankTest\\BankTest.csproj|solutionrelative:banktest\\bankaccounttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{255F7FCF-5F2D-4E97-AB9B-82A4DE0F645C}|Bank\\Bank.csproj|e:\\entornos de desarrollo\\bank\\bank\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{255F7FCF-5F2D-4E97-AB9B-82A4DE0F645C}|Bank\\Bank.csproj|solutionrelative:bank\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BankAccountTests.cs",
+              "DocumentMoniker": "E:\\ENTORNOS DE DESARROLLO\\Bank\\BankTest\\BankAccountTests.cs",
+              "RelativeDocumentMoniker": "BankTest\\BankAccountTests.cs",
+              "ToolTip": "E:\\ENTORNOS DE DESARROLLO\\Bank\\BankTest\\BankAccountTests.cs",
+              "RelativeToolTip": "BankTest\\BankAccountTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T10:29:57.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "E:\\ENTORNOS DE DESARROLLO\\Bank\\Bank\\BankAccount.cs",
+              "RelativeDocumentMoniker": "Bank\\BankAccount.cs",
+              "ToolTip": "E:\\ENTORNOS DE DESARROLLO\\Bank\\Bank\\BankAccount.cs",
+              "RelativeToolTip": "Bank\\BankAccount.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAwDIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T10:20:30.752Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
